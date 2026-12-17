@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T05:57:53+00:00",
-  "exported_at": "2026-12-17T05:58:41+00:00",
+  "generated_at": "2026-12-17T13:12:51+00:00",
+  "exported_at": "2026-12-17T13:13:39+00:00",
   "site": {
     "name": "京东硬件价格追踪",
     "tagline": "不止告诉你现在多少钱，还告诉你这个价值不值得买",
@@ -33,7 +33,7 @@
   "counts": {
     "products": 86,
     "listings": 96,
-    "history_points": 3890
+    "history_points": 3911
   },
   "products": [
     {
@@ -1763,7 +1763,7 @@
       "condition": null
     },
     {
-      "id": 9943,
+      "id": 9993,
       "product_id": 65,
       "platform": "zol",
       "title_raw": "金士顿骇客神条FURY 8GB DDR4 2666 RGB（HX426C16FB3A/8）",
@@ -1776,12 +1776,12 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:07+00:00",
+      "captured_at": "2026-12-17T13:12:05+00:00",
       "seller_type": null,
       "condition": null
     },
     {
-      "id": 9944,
+      "id": 9994,
       "product_id": 66,
       "platform": "zol",
       "title_raw": "金士顿HyperX Predator  16GB DDR4 2933 RGB灯条（套装）",
@@ -1794,7 +1794,7 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:09+00:00",
+      "captured_at": "2026-12-17T13:12:07+00:00",
       "seller_type": null,
       "condition": null
     },
@@ -1925,7 +1925,7 @@
       "condition": null
     },
     {
-      "id": 9955,
+      "id": 10005,
       "product_id": 89,
       "platform": "zol",
       "title_raw": "长城HOPE-6000DS",
@@ -1938,12 +1938,12 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:32+00:00",
+      "captured_at": "2026-12-17T13:12:30+00:00",
       "seller_type": null,
       "condition": null
     },
     {
-      "id": 9957,
+      "id": 10007,
       "product_id": 90,
       "platform": "zol",
       "title_raw": "长城金牌巨龙GW-EPS1000DA(90+)",
@@ -1956,12 +1956,12 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:35+00:00",
+      "captured_at": "2026-12-17T13:12:34+00:00",
       "seller_type": null,
       "condition": null
     },
     {
-      "id": 9960,
+      "id": 10010,
       "product_id": 92,
       "platform": "zol",
       "title_raw": "振华冰山金蝶550W 能效版",
@@ -1974,12 +1974,12 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:41+00:00",
+      "captured_at": "2026-12-17T13:12:40+00:00",
       "seller_type": null,
       "condition": null
     },
     {
-      "id": 9961,
+      "id": 10011,
       "product_id": 93,
       "platform": "zol",
       "title_raw": "航嘉冷静王钻石2.3+版",
@@ -1992,12 +1992,12 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:43+00:00",
+      "captured_at": "2026-12-17T13:12:42+00:00",
       "seller_type": null,
       "condition": null
     },
     {
-      "id": 9963,
+      "id": 10013,
       "product_id": 95,
       "platform": "zol",
       "title_raw": "长城V5 GW-ATX500BL 直出线版",
@@ -2010,12 +2010,12 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:47+00:00",
+      "captured_at": "2026-12-17T13:12:46+00:00",
       "seller_type": null,
       "condition": null
     },
     {
-      "id": 9964,
+      "id": 10014,
       "product_id": 96,
       "platform": "zol",
       "title_raw": "长城双动力静音BTX-400SEL-P4",
@@ -2028,7 +2028,7 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:49+00:00",
+      "captured_at": "2026-12-17T13:12:48+00:00",
       "seller_type": null,
       "condition": null
     },
@@ -2465,7 +2465,7 @@
       "condition": "new"
     },
     {
-      "id": 9919,
+      "id": 9969,
       "product_id": 163,
       "platform": "zol",
       "title_raw": "技嘉GeForce RTX 5060 Ti GAMING OC 16G",
@@ -2478,7 +2478,7 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:56:18+00:00",
+      "captured_at": "2026-12-17T13:11:14+00:00",
       "seller_type": null,
       "condition": null
     },
@@ -2501,7 +2501,7 @@
       "condition": "new"
     },
     {
-      "id": 9923,
+      "id": 9973,
       "product_id": 164,
       "platform": "zol",
       "title_raw": "微星GeForce RTX 5060 8G GAMING TRIO OC",
@@ -2514,12 +2514,12 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:56:26+00:00",
+      "captured_at": "2026-12-17T13:11:22+00:00",
       "seller_type": null,
       "condition": null
     },
     {
-      "id": 9921,
+      "id": 9971,
       "product_id": 166,
       "platform": "zol",
       "title_raw": "华硕TUF-RTX5070TI-O16G",
@@ -2532,7 +2532,7 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:56:22+00:00",
+      "captured_at": "2026-12-17T13:11:18+00:00",
       "seller_type": null,
       "condition": null
     },
@@ -2555,7 +2555,7 @@
       "condition": null
     },
     {
-      "id": 9948,
+      "id": 9998,
       "product_id": 190,
       "platform": "zol",
       "title_raw": "金士顿叛逆者Renegade 32GB(16G*2) DDR5 6000 灯条RGB白",
@@ -2568,7 +2568,7 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:16+00:00",
+      "captured_at": "2026-12-17T13:12:16+00:00",
       "seller_type": null,
       "condition": null
     },
@@ -2627,7 +2627,7 @@
       "condition": null
     },
     {
-      "id": 9965,
+      "id": 10015,
       "product_id": 200,
       "platform": "zol",
       "title_raw": "航嘉WD750K全模组 新版",
@@ -2640,7 +2640,7 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:51+00:00",
+      "captured_at": "2026-12-17T13:12:50+00:00",
       "seller_type": null,
       "condition": null
     },
@@ -3221,7 +3221,7 @@
       "condition": null
     },
     {
-      "id": 9932,
+      "id": 9982,
       "product_id": 265,
       "platform": "zol",
       "title_raw": "ASUS（华硕）RTX 4060 Ti DUAL-RTX4060TI-O16G",
@@ -3234,7 +3234,7 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:56:44+00:00",
+      "captured_at": "2026-12-17T13:11:40+00:00",
       "seller_type": null,
       "condition": null
     },
@@ -3275,7 +3275,7 @@
       "condition": null
     },
     {
-      "id": 9927,
+      "id": 9977,
       "product_id": 279,
       "platform": "zol",
       "title_raw": "七彩虹iGame GeForce RTX 5070 Ti Ultra W OC 16GB",
@@ -3288,12 +3288,12 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:56:34+00:00",
+      "captured_at": "2026-12-17T13:11:30+00:00",
       "seller_type": null,
       "condition": null
     },
     {
-      "id": 9953,
+      "id": 10003,
       "product_id": 280,
       "platform": "zol",
       "title_raw": "金士顿骇客神条FURY 16GB（2×8GB）DDR4 3200（HX432C18FB2K2/16）",
@@ -3306,7 +3306,7 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:26+00:00",
+      "captured_at": "2026-12-17T13:12:25+00:00",
       "seller_type": null,
       "condition": null
     },
@@ -3329,7 +3329,7 @@
       "condition": null
     },
     {
-      "id": 9966,
+      "id": 10016,
       "product_id": 284,
       "platform": "zol",
       "title_raw": "振华LEADEX III HG 750W",
@@ -3342,12 +3342,12 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:53+00:00",
+      "captured_at": "2026-12-17T13:12:51+00:00",
       "seller_type": null,
       "condition": null
     },
     {
-      "id": 9926,
+      "id": 9976,
       "product_id": 286,
       "platform": "zol",
       "title_raw": "华硕TUF-RTX4090-24G-GAMING",
@@ -3360,12 +3360,12 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:56:32+00:00",
+      "captured_at": "2026-12-17T13:11:28+00:00",
       "seller_type": null,
       "condition": null
     },
     {
-      "id": 9925,
+      "id": 9975,
       "product_id": 288,
       "platform": "zol",
       "title_raw": "技嘉GeForce RTX 5070 Ti Gaming OC 16G魔鹰",
@@ -3378,12 +3378,12 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:56:30+00:00",
+      "captured_at": "2026-12-17T13:11:26+00:00",
       "seller_type": null,
       "condition": null
     },
     {
-      "id": 9950,
+      "id": 10000,
       "product_id": 293,
       "platform": "zol",
       "title_raw": "金士顿FURY Beast 32GB（2×16GB）DDR5 6000（KF560C40BBK2-32）",
@@ -3396,7 +3396,7 @@
       "account_kind": "anon",
       "coupon_scope": "none",
       "confidence": "partial",
-      "captured_at": "2026-12-17T05:57:20+00:00",
+      "captured_at": "2026-12-17T13:12:19+00:00",
       "seller_type": null,
       "condition": null
     }
@@ -4339,6 +4339,10 @@
         [
           "2026-12-17T05:57:07+00:00",
           36900
+        ],
+        [
+          "2026-12-17T13:12:05+00:00",
+          36900
         ]
       ]
     },
@@ -5068,6 +5072,10 @@
         ],
         [
           "2026-12-17T05:57:09+00:00",
+          39900
+        ],
+        [
+          "2026-12-17T13:12:07+00:00",
           39900
         ]
       ]
@@ -6137,6 +6145,10 @@
         [
           "2026-12-17T05:57:32+00:00",
           19900
+        ],
+        [
+          "2026-12-17T13:12:30+00:00",
+          19900
         ]
       ]
     },
@@ -6854,6 +6866,10 @@
         ],
         [
           "2026-12-17T05:57:35+00:00",
+          44900
+        ],
+        [
+          "2026-12-17T13:12:34+00:00",
           44900
         ]
       ]
@@ -7573,6 +7589,10 @@
         [
           "2026-12-17T05:57:41+00:00",
           47900
+        ],
+        [
+          "2026-12-17T13:12:40+00:00",
+          47900
         ]
       ]
     },
@@ -8290,6 +8310,10 @@
         ],
         [
           "2026-12-17T05:57:43+00:00",
+          18900
+        ],
+        [
+          "2026-12-17T13:12:42+00:00",
           18900
         ]
       ]
@@ -9009,6 +9033,10 @@
         [
           "2026-12-17T05:57:47+00:00",
           32900
+        ],
+        [
+          "2026-12-17T13:12:46+00:00",
+          32900
         ]
       ]
     },
@@ -9726,6 +9754,10 @@
         ],
         [
           "2026-12-17T05:57:49+00:00",
+          18900
+        ],
+        [
+          "2026-12-17T13:12:48+00:00",
           18900
         ]
       ]
@@ -11367,6 +11399,10 @@
         [
           "2026-12-17T05:56:18+00:00",
           409900
+        ],
+        [
+          "2026-12-17T13:11:14+00:00",
+          409900
         ]
       ]
     },
@@ -12073,6 +12109,10 @@
         [
           "2026-12-17T05:56:26+00:00",
           289900
+        ],
+        [
+          "2026-12-17T13:11:22+00:00",
+          289900
         ]
       ]
     },
@@ -12778,6 +12818,10 @@
         ],
         [
           "2026-12-17T05:56:22+00:00",
+          849900
+        ],
+        [
+          "2026-12-17T13:11:18+00:00",
           849900
         ]
       ]
@@ -13610,6 +13654,10 @@
         ],
         [
           "2026-12-17T05:57:16+00:00",
+          47900
+        ],
+        [
+          "2026-12-17T13:12:16+00:00",
           47900
         ]
       ]
@@ -15356,6 +15404,10 @@
         ],
         [
           "2026-12-17T05:57:51+00:00",
+          47900
+        ],
+        [
+          "2026-12-17T13:12:50+00:00",
           47900
         ]
       ]
@@ -17457,6 +17509,10 @@
         [
           "2026-12-17T05:56:44+00:00",
           680000
+        ],
+        [
+          "2026-12-17T13:11:40+00:00",
+          680000
         ]
       ]
     },
@@ -17955,6 +18011,10 @@
         [
           "2026-12-17T05:56:16+00:00",
           759900
+        ],
+        [
+          "2026-12-17T13:11:12+00:00",
+          759900
         ]
       ]
     },
@@ -18108,6 +18168,10 @@
         ],
         [
           "2026-12-17T05:57:26+00:00",
+          67900
+        ],
+        [
+          "2026-12-17T13:12:25+00:00",
           67900
         ]
       ]
@@ -18497,6 +18561,10 @@
         [
           "2026-12-17T05:57:53+00:00",
           69900
+        ],
+        [
+          "2026-12-17T13:12:51+00:00",
+          69900
         ]
       ]
     },
@@ -18811,6 +18879,10 @@
         [
           "2026-12-17T05:56:32+00:00",
           1299900
+        ],
+        [
+          "2026-12-17T13:11:28+00:00",
+          1299900
         ]
       ]
     },
@@ -19093,6 +19165,10 @@
         [
           "2026-12-17T05:56:30+00:00",
           799900
+        ],
+        [
+          "2026-12-17T13:11:26+00:00",
+          799900
         ]
       ]
     },
@@ -19206,6 +19282,10 @@
         ],
         [
           "2026-12-17T05:57:20+00:00",
+          189900
+        ],
+        [
+          "2026-12-17T13:12:19+00:00",
           189900
         ]
       ]
@@ -19476,14 +19556,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 182,
+      "hist_points": 183,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:37:47+00:00",
-          "p": 36900
-        },
         {
           "t": "2026-11-27T04:18:07+00:00",
           "p": 36900
@@ -19639,12 +19715,16 @@
         {
           "t": "2026-12-17T05:57:07+00:00",
           "p": 36900
+        },
+        {
+          "t": "2026-12-17T13:12:05+00:00",
+          "p": 36900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 36900,
-      "points": 182,
+      "points": 183,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -19666,14 +19746,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 181,
+      "hist_points": 182,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:37:48+00:00",
-          "p": 39900
-        },
         {
           "t": "2026-11-27T04:18:10+00:00",
           "p": 39900
@@ -19829,12 +19905,16 @@
         {
           "t": "2026-12-17T05:57:09+00:00",
           "p": 39900
+        },
+        {
+          "t": "2026-12-17T13:12:07+00:00",
+          "p": 39900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 39900,
-      "points": 181,
+      "points": 182,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -20306,14 +20386,10 @@
       "vs_avg_pct": -6.9,
       "vs_min_pct": 0,
       "at_hist_low": true,
-      "hist_points": 236,
+      "hist_points": 237,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:38:12+00:00",
-          "p": 19900
-        },
         {
           "t": "2026-11-27T04:18:33+00:00",
           "p": 19900
@@ -20469,12 +20545,16 @@
         {
           "t": "2026-12-17T05:57:32+00:00",
           "p": 19900
+        },
+        {
+          "t": "2026-12-17T13:12:30+00:00",
+          "p": 19900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
-      "hist_avg": 21375,
-      "points": 236,
+      "hist_avg": 21368,
+      "points": 237,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -20496,14 +20576,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 178,
+      "hist_points": 179,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:38:15+00:00",
-          "p": 44900
-        },
         {
           "t": "2026-11-27T04:18:36+00:00",
           "p": 44900
@@ -20659,12 +20735,16 @@
         {
           "t": "2026-12-17T05:57:35+00:00",
           "p": 44900
+        },
+        {
+          "t": "2026-12-17T13:12:34+00:00",
+          "p": 44900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 44900,
-      "points": 178,
+      "points": 179,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -20686,14 +20766,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 178,
+      "hist_points": 179,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:38:21+00:00",
-          "p": 47900
-        },
         {
           "t": "2026-11-27T04:18:42+00:00",
           "p": 47900
@@ -20849,12 +20925,16 @@
         {
           "t": "2026-12-17T05:57:41+00:00",
           "p": 47900
+        },
+        {
+          "t": "2026-12-17T13:12:40+00:00",
+          "p": 47900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 47900,
-      "points": 178,
+      "points": 179,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -20876,14 +20956,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 178,
+      "hist_points": 179,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:38:23+00:00",
-          "p": 18900
-        },
         {
           "t": "2026-11-27T04:18:44+00:00",
           "p": 18900
@@ -21039,12 +21115,16 @@
         {
           "t": "2026-12-17T05:57:43+00:00",
           "p": 18900
+        },
+        {
+          "t": "2026-12-17T13:12:42+00:00",
+          "p": 18900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 18900,
-      "points": 178,
+      "points": 179,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -21066,14 +21146,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 178,
+      "hist_points": 179,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:38:27+00:00",
-          "p": 32900
-        },
         {
           "t": "2026-11-27T04:18:48+00:00",
           "p": 32900
@@ -21229,12 +21305,16 @@
         {
           "t": "2026-12-17T05:57:47+00:00",
           "p": 32900
+        },
+        {
+          "t": "2026-12-17T13:12:46+00:00",
+          "p": 32900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 32900,
-      "points": 178,
+      "points": 179,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -21256,14 +21336,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 178,
+      "hist_points": 179,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:38:29+00:00",
-          "p": 18900
-        },
         {
           "t": "2026-11-27T04:18:50+00:00",
           "p": 18900
@@ -21419,12 +21495,16 @@
         {
           "t": "2026-12-17T05:57:49+00:00",
           "p": 18900
+        },
+        {
+          "t": "2026-12-17T13:12:48+00:00",
+          "p": 18900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 18900,
-      "points": 178,
+      "points": 179,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -22974,14 +23054,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 175,
+      "hist_points": 176,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:37:02+00:00",
-          "p": 849900
-        },
         {
           "t": "2026-11-27T04:17:23+00:00",
           "p": 849900
@@ -23137,12 +23213,16 @@
         {
           "t": "2026-12-17T05:56:22+00:00",
           "p": 849900
+        },
+        {
+          "t": "2026-12-17T13:11:18+00:00",
+          "p": 849900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 849900,
-      "points": 175,
+      "points": 176,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -23354,14 +23434,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 172,
+      "hist_points": 173,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:37:56+00:00",
-          "p": 47900
-        },
         {
           "t": "2026-11-27T04:18:17+00:00",
           "p": 47900
@@ -23517,12 +23593,16 @@
         {
           "t": "2026-12-17T05:57:16+00:00",
           "p": 47900
+        },
+        {
+          "t": "2026-12-17T13:12:16+00:00",
+          "p": 47900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 47900,
-      "points": 172,
+      "points": 173,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -23962,14 +24042,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 170,
+      "hist_points": 171,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:38:31+00:00",
-          "p": 47900
-        },
         {
           "t": "2026-11-27T04:18:52+00:00",
           "p": 47900
@@ -24125,12 +24201,16 @@
         {
           "t": "2026-12-17T05:57:51+00:00",
           "p": 47900
+        },
+        {
+          "t": "2026-12-17T13:12:50+00:00",
+          "p": 47900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 47900,
-      "points": 170,
+      "points": 171,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -25654,14 +25734,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 142,
+      "hist_points": 143,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:37:26+00:00",
-          "p": 680000
-        },
         {
           "t": "2026-11-27T04:17:47+00:00",
           "p": 680000
@@ -25817,12 +25893,16 @@
         {
           "t": "2026-12-17T05:56:44+00:00",
           "p": 680000
+        },
+        {
+          "t": "2026-12-17T13:11:40+00:00",
+          "p": 680000
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 680000,
-      "points": 142,
+      "points": 143,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -25932,14 +26012,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 149,
+      "hist_points": 151,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-29T01:20:09+00:00",
-          "p": 759900
-        },
         {
           "t": "2026-11-29T10:28:34+00:00",
           "p": 759900
@@ -26095,12 +26171,16 @@
         {
           "t": "2026-12-17T05:56:16+00:00",
           "p": 759900
+        },
+        {
+          "t": "2026-12-17T13:11:12+00:00",
+          "p": 759900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 759900,
-      "points": 149,
+      "points": 151,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -26136,9 +26216,9 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 37,
+      "hist_points": 38,
       "trend_platform": "zol",
-      "trend_points": 37,
+      "trend_points": 38,
       "trend": [
         {
           "t": "2026-11-05T09:32:29+00:00",
@@ -26287,12 +26367,16 @@
         {
           "t": "2026-12-17T05:57:26+00:00",
           "p": 67900
+        },
+        {
+          "t": "2026-12-17T13:12:25+00:00",
+          "p": 67900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 67900,
-      "points": 37,
+      "points": 38,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -26370,14 +26454,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 91,
+      "hist_points": 92,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:38:32+00:00",
-          "p": 69900
-        },
         {
           "t": "2026-11-27T04:18:53+00:00",
           "p": 69900
@@ -26533,12 +26613,16 @@
         {
           "t": "2026-12-17T05:57:53+00:00",
           "p": 69900
+        },
+        {
+          "t": "2026-12-17T13:12:51+00:00",
+          "p": 69900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 69900,
-      "points": 91,
+      "points": 92,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -26560,14 +26644,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 77,
+      "hist_points": 78,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:37:14+00:00",
-          "p": 1299900
-        },
         {
           "t": "2026-11-27T04:17:35+00:00",
           "p": 1299900
@@ -26723,12 +26803,16 @@
         {
           "t": "2026-12-17T05:56:32+00:00",
           "p": 1299900
+        },
+        {
+          "t": "2026-12-17T13:11:28+00:00",
+          "p": 1299900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 1299900,
-      "points": 77,
+      "points": 78,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -26750,14 +26834,10 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 69,
+      "hist_points": 70,
       "trend_platform": "zol",
       "trend_points": 40,
       "trend": [
-        {
-          "t": "2026-11-26T21:37:12+00:00",
-          "p": 799900
-        },
         {
           "t": "2026-11-27T04:17:33+00:00",
           "p": 799900
@@ -26913,12 +26993,16 @@
         {
           "t": "2026-12-17T05:56:30+00:00",
           "p": 799900
+        },
+        {
+          "t": "2026-12-17T13:11:26+00:00",
+          "p": 799900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 799900,
-      "points": 69,
+      "points": 70,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -26954,9 +27038,9 @@
       "vs_avg_pct": 0,
       "vs_min_pct": 0,
       "at_hist_low": false,
-      "hist_points": 27,
+      "hist_points": 28,
       "trend_platform": "zol",
-      "trend_points": 27,
+      "trend_points": 28,
       "trend": [
         {
           "t": "2026-12-03T07:31:10+00:00",
@@ -27065,12 +27149,16 @@
         {
           "t": "2026-12-17T05:57:20+00:00",
           "p": 189900
+        },
+        {
+          "t": "2026-12-17T13:12:19+00:00",
+          "p": 189900
         }
       ],
       "msrp": null,
       "discount_vs_msrp": null,
       "hist_avg": 189900,
-      "points": 27,
+      "points": 28,
       "platform_count": 1,
       "confidence": "partial",
       "is_good_deal": false,
@@ -28638,6 +28726,27 @@
       "ok_count": 12,
       "fail_count": 0,
       "anomaly_count": 0,
+      "started_at": "2026-12-17T13:12:29+00:00"
+    },
+    {
+      "status": "ok",
+      "ok_count": 16,
+      "fail_count": 0,
+      "anomaly_count": 0,
+      "started_at": "2026-12-17T13:11:54+00:00"
+    },
+    {
+      "status": "ok",
+      "ok_count": 22,
+      "fail_count": 0,
+      "anomaly_count": 0,
+      "started_at": "2026-12-17T13:11:10+00:00"
+    },
+    {
+      "status": "ok",
+      "ok_count": 12,
+      "fail_count": 0,
+      "anomaly_count": 0,
       "started_at": "2026-12-17T05:57:30+00:00"
     },
     {
@@ -28646,27 +28755,6 @@
       "fail_count": 0,
       "anomaly_count": 0,
       "started_at": "2026-12-17T05:56:58+00:00"
-    },
-    {
-      "status": "ok",
-      "ok_count": 22,
-      "fail_count": 0,
-      "anomaly_count": 0,
-      "started_at": "2026-12-17T05:56:12+00:00"
-    },
-    {
-      "status": "ok",
-      "ok_count": 12,
-      "fail_count": 0,
-      "anomaly_count": 0,
-      "started_at": "2026-12-17T00:09:44+00:00"
-    },
-    {
-      "status": "ok",
-      "ok_count": 16,
-      "fail_count": 0,
-      "anomaly_count": 0,
-      "started_at": "2026-12-17T00:09:11+00:00"
     }
   ]
 }
